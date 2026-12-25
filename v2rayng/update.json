@@ -1,1 +1,1 @@
-{"version":"2.4.9-pro6","downloadUrl":"https://raw.githubusercontent.com/xululi888-glitch/v2rayNG/update-host/v2rayng/v2rayNG-Pro.apk","notes":"阶段6：应用名改为 XuLuLi网络，新图标；更新托管 Cloudflare 优先、公开托管分支回退，App 内点检查更新即可下载，私有仓库保持私有。"}
+{"version":"2.4.9-pro7","downloadUrl":"https://raw.githubusercontent.com/xululi888-glitch/v2rayNG/update-host/v2rayng/v2rayNG-Pro.apk","notes":"阶段7：通知栏改版，第一行节点名+延迟，第二行出口IP+地区+机房/家庭/移动标签，展开看proxy/direct实时网速；出口变动通知同步更新。"}
