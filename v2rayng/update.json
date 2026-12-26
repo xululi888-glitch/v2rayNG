@@ -1,1 +1,1 @@
-{"version": "2.4.9-pro17", "downloadUrl": "https://raw.githubusercontent.com/xululi888-glitch/v2rayNG/update-host/v2rayng/v2rayNG-Pro.apk", "notes": "pro17：固定签名密钥，以后覆盖安装签名一致。注意：pro14及更早版本签名不同，需先备份再卸载重装一次。"}
+{"version": "2.4.9-pro18", "downloadUrl": "https://raw.githubusercontent.com/xululi888-glitch/v2rayNG/update-host/v2rayng/v2rayNG-Pro.apk", "notes": "pro18：图标球体缩小、浅色底去黑边；固定签名。pro14及更早签名不同，需备份后卸载重装一次。"}
