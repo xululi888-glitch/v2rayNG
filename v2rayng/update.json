@@ -1,1 +1,1 @@
-{"version": "2.4.9-pro19", "downloadUrl": "https://raw.githubusercontent.com/xululi888-glitch/v2rayNG/update-host/v2rayng/%E8%AE%B8%E6%B0%8F%E9%9A%A7%E9%81%93.apk", "notes": "pro19：下载文件名改为许氏隧道.apk；固定签名，可覆盖更新。pro14及更早签名不同，需备份后卸载重装一次。"}
+{"version": "2.4.9-pro20", "downloadUrl": "https://raw.githubusercontent.com/xululi888-glitch/v2rayNG/update-host/v2rayng/%E8%AE%B8%E6%B0%8F%E9%9A%A7%E9%81%93.apk", "notes": "pro20：自动优选阈值/重试可设置，超阈值全测速选最低；固定签名，可覆盖更新。"}
