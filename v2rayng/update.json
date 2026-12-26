@@ -1,1 +1,1 @@
-{"version": "2.4.9-pro16", "downloadUrl": "https://raw.githubusercontent.com/xululi888-glitch/v2rayNG/update-host/v2rayng/v2rayNG-Pro.apk", "notes": "pro16：磁贴改许氏隧道名+新图标；订阅更新走移动数据重试，车机WiFi下也能更新。"}
+{"version": "2.4.9-pro17", "downloadUrl": "https://raw.githubusercontent.com/xululi888-glitch/v2rayNG/update-host/v2rayng/v2rayNG-Pro.apk", "notes": "pro17：固定签名密钥，以后覆盖安装签名一致。注意：pro14及更早版本签名不同，需先备份再卸载重装一次。"}
